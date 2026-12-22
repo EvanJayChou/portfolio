@@ -14,7 +14,7 @@ export default function ProjectsShowcase() {
       id: 1,
       title: "Coordinated Bipedal Robotics",
       subtitle: "BDX OpenDuck and Isaac Lab",
-      banner: "/placeholder.svg?height=120&width=400",
+      banner: "./placeholder.svg?height=120&width=400",
       description:
         "Researching reinforcement learning methods through simulations by coordinating bipedal robots in complex environments, enhancing their adaptability.",
       detailedDescription:
@@ -37,9 +37,9 @@ export default function ProjectsShowcase() {
     },
     {
       id: 2,
-      title: "VLA Robotics Model",
-      subtitle: "Small-Scale Fusion and Training",
-      banner: "",
+      title: "Uncertainty-Guided Autonomous Gaussian Splatting",
+      subtitle: "On Low-Cost Robotic Platforms",
+      banner: "./placeholder.svg?height=120&width=400",
       description: "",
       detailedDescription: "",
       period: "2026 - Present",
@@ -47,7 +47,7 @@ export default function ProjectsShowcase() {
       category: "robotics",
       color: "from-blue-500 to-purple-500",
       icon: Camera,
-      technologies: ["Vision Language Action Models", "ViT Transformers", "Large Language Models", "VLA Encoding", "Simulative Testing"],
+      technologies: ["Autonomous Gaussian Splatting", "Scene Reconstruction", "Extrinsic Sensor Calibration"],
       metrics: {},
       achievements: [
         "TBD"
@@ -55,7 +55,7 @@ export default function ProjectsShowcase() {
       challenges: [
         "TBD",
       ],
-      links: {github: "https://github.com/EvanJayChou/vla_robotics"}
+      links: {github: "https://github.com/EvanJayChou/echou_ece_honors_project/tree/main", report: "https://drive.google.com/file/d/17pW-F8F7tAUIMluCQsw6qXdDxhOYsfba/view?usp=sharing"}
     },
     {
       id: 3,
@@ -96,7 +96,7 @@ export default function ProjectsShowcase() {
       detailedDescription:
         "TBD",
       period: "2026",
-      status: "Current",
+      status: "Complete",
       category: "robotics",
       color: "from-green-500 to-blue-500",
       icon: Brain,
