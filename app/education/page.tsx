@@ -17,7 +17,6 @@ import {
   ChevronDown,
   ChevronUp,
   ExternalLink,
-  Star,
   Bookmark,
 } from "lucide-react"
 import Image from "next/image"
@@ -41,7 +40,6 @@ export default function EducationPage() {
       degree: "Master of Science in Electrical and Computer Engineering",
       period: "2027-2028",
       expectedGraduation: "June 2028",
-      gpa: "N/A",
       logoUrl: "./ucsd.png?height=120&width=120",
       status: "Current",
       description:
@@ -66,7 +64,6 @@ export default function EducationPage() {
       degree: "Bachelor of Science in Electrical Engineering",
       period: "2025 - 2027",
       expectedGraduation: "June 2027",
-      gpa: "3.58",
       logoUrl: "./ucsd.png?height=120&width=120",
       status: "Current",
       description:
@@ -78,57 +75,43 @@ export default function EducationPage() {
           code: "ECE 148",
           name: "Intro to Autonomous Vehicles",
           description: "Introduction to AV systems, including robot autonomy, deep learning-based perception, embedded systems with Linux OS.",
-          grade: "A+",
-          credits: 4,
-          term: "Spring 2026"
+          credits: 4
         },
         {
           code: "ECE 171A-B",
           name: "Linear Control System Theory",
           description: "Introduction to linear control systems, including system modeling, stability analysis, and control design.",
-          grade: "A-",
-          credits: 8,
-          term: "Spring 2026 - Fall 2026",
+          credits: 8
         },
         {
           code: "ECE 180",
           name: "Intro to AI on the Edge",
           description: "Introduction to edge AI applications with computer vision, LLMs, and embedded firmware using the Arduino Uno Q.",
-          grade: "A+",
-          credits: 4,
-          term: "Summer 2026"
+          credits: 4
         },
         {
           code: "ECE 174",
           name: "Introduction to Linear and Nonlinear Optimization with Applications",
           description: "Intro to linear least squares problem, constrained and unconstrained quadratic optimization, and linear transformations.",
-          grade: "IP",
-          credits: 4,
-          term: "Fall 2026"
+          credits: 4
         },
         {
           code: "ECE 100",
           name: "Linear Electronic Systems",
           description: "Linear active circuit and system design with frequency response, Laplace transforms, design and stability of filters.",
-          grade: "IP",
-          credits: 4,
-          term: "Fall 2026",
+          credits: 4
         },
         {
           code: "ECE 109",
           name: "Engineering Probability and Statistics",
           description: "Introduction to probability theory, including combinatrics, random variables, and probability distributions.",
-          grade: "B",
-          credits: 4,
-          term: "Fall 2025",
+          credits: 4
         },
         {
           code: "COGS 108",
           name: "Data Science in Practice",
           description: "Introduction to data science methods, including data augmentation, manipulation, and analysis.",
-          grade: "A-",
-          credits: 4,
-          term: "Spring 2026"
+          credits: 4
         }
       ],
       achievements: [
@@ -155,7 +138,6 @@ export default function EducationPage() {
       degree: "Associate of Science in Applied Sciences, Natural Sciences",
       period: "2023 - 2025",
       expectedGraduation: "June 2025",
-      gpa: "3.8/4.0",
       logoUrl: "./pcc.png?height=120&width=120",
       status: "Completed",
       description:
@@ -167,25 +149,19 @@ export default function EducationPage() {
           code: "CS 033",
           name: "Advanced Java Programming and Data Structures",
           description: "In-depth study of data structures and algorithms using Java, including trees, graphs, and advanced sorting techniques.",
-          grade: "A",
-          credits: 3,
-          term: "Spring 2025",
+          credits: 3
         },
         {
           code: "MATH 010",
           name: "Linear Algebra and Applications",
           description: "Introduction to linear algebra concepts, including vector spaces, matrices, and eigenvalues.",
-          grade: "A",
-          credits: 4,
-          term: "Spring 2024",
+          credits: 4
         },
         {
           code: "MATH 055",
           name: "Differential Equations",
           description: "Study of ordinary differential equations, including first-order and second-order equations, and applications in engineering.",
-          grade: "A",
-          credits: 4,
-          term: "Winter 2025",
+          credits: 4
         }
       ],
       achievements: [
@@ -292,10 +268,6 @@ export default function EducationPage() {
                               <div className="flex items-center gap-1">
                                 <Calendar className="h-4 w-4" />
                                 {university.period}
-                              </div>
-                              <div className="flex items-center gap-1">
-                                <Star className="h-4 w-4 text-amber-500" />
-                                GPA: {university.gpa}
                               </div>
                             </div>
                           </div>
@@ -407,30 +379,13 @@ export default function EducationPage() {
                               (course, index) => (
                                 <Card key={index} className="overflow-hidden hover:shadow-md transition-shadow">
                                   <CardHeader className="bg-muted/30 p-4">
-                                    <div className="flex justify-between items-start">
-                                      <div>
-                                        <CardTitle className="text-base">{course.name}</CardTitle>
-                                        <CardDescription>{course.code}</CardDescription>
-                                      </div>
-                                      <Badge
-                                        className={`${
-                                          course.grade === "A+" || course.grade === "A"
-                                            ? "bg-green-100 text-green-800 hover:bg-green-100"
-                                            : course.grade === "A-" || course.grade === "B+"
-                                              ? "bg-blue-100 text-blue-800 hover:bg-blue-100"
-                                              : "bg-orange-100 text-orange-800 hover:bg-orange-100"
-                                        }`}
-                                      >
-                                        {course.grade}
-                                      </Badge>
+                                    <div>
+                                      <CardTitle className="text-base">{course.name}</CardTitle>
+                                      <CardDescription>{course.code}</CardDescription>
                                     </div>
                                   </CardHeader>
                                   <CardContent className="p-4">
                                     <p className="text-sm text-muted-foreground">{course.description}</p>
-                                    <div className="flex justify-between items-center mt-3 text-sm">
-                                      <span>{course.credits} Credits</span>
-                                      <span className="text-muted-foreground">{course.term}</span>
-                                    </div>
                                   </CardContent>
                                 </Card>
                               ),

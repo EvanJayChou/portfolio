@@ -26,7 +26,7 @@ export default function SkillsPage() {
     {
       name: "ROS 2",
       logo: "./logos/ros.jpg?height=60&width=60",
-      proficiency: 75,
+      proficiency: 90,
       experience: "2+ years",
       projects: 2,
       description: "Robotic systems for data telemetry and control systems."
@@ -34,7 +34,7 @@ export default function SkillsPage() {
     {
       name: "PyTorch",
       logo: "./logos/torch.png?height=120&width=120",
-      proficiency: 80,
+      proficiency: 90,
       experience: "3+ years",
       projects: 4,
       description: "Deep learning model development and deployment at scale",
@@ -127,7 +127,7 @@ export default function SkillsPage() {
     {
       name: "ROS 2 (Robot Operating System)",
       category: "tools",
-      proficiency: 70,
+      proficiency: 90,
       logo: "./logos/ros.jpg?height=60&width=60",
       level: "Intermediate",
       trending: true,
@@ -135,7 +135,7 @@ export default function SkillsPage() {
     {
       name: "Linux",
       category: "tools",
-      proficiency: 70,
+      proficiency: 80,
       logo: "./logos/linux.png?height=60&width=60",
       level: "Beginner",
       trending: false,
@@ -233,7 +233,7 @@ export default function SkillsPage() {
     {
       name:"Matplotlib",
       category: "datascience",
-      proficiency: 90,
+      proficiency: 100,
       logo: "./logos/matplotlib.png?height=60&width=60",
       level: "Advanced",
       trending: false,
@@ -241,7 +241,7 @@ export default function SkillsPage() {
     {
       name: "Seaborn",
       category: "datascience",
-      proficiency: 80,
+      proficiency: 100,
       logo: "./logos/seaborn.svg?height=60&width=60",
       level: "Intermediate",
       trending: false,
@@ -283,7 +283,7 @@ export default function SkillsPage() {
     {
       name: "Git/GitHub",
       category: "dev",
-      proficiency: 90,
+      proficiency: 100,
       logo: "./logos/github.png?height=60&width=60",
       level: "Advanced",
       trending: false,
@@ -291,7 +291,7 @@ export default function SkillsPage() {
     {
       name: "Docker",
       category: "dev",
-      proficiency: 30,
+      proficiency: 60,
       logo: "./logos/docker.png?height=60&width=60",
       level: "Beginner",
       trending: false

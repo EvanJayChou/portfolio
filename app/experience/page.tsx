@@ -7,54 +7,80 @@ export default function ExperiencePage() {
   const experiences = [
     {
       title: "ECE Honors Researcher",
-      company: "UCSD ECE Department",
+      company: "UCSD Physical AI Lab and Video Processing Lab",
       location: "La Jolla, CA",
-      period: "August 2026 - Present",
-      duration: "1 month",
-      type: "Membership",
+      period: "April 2026 - Present",
+      duration: "8 months",
+      type: "Internship",
       logoUrl: "./logos/jsoe.jpeg?height=60&width=60",
       status: "Current",
       category: "work",
-      description: "Researching uncertainty-guided autonomous exploration via online 3D Gaussian Splatting on low-cost robotic platforms. Designing a dual-compute system using RGB-D for real-time 3D scene reconstruction & environmental state representation. Developing an uncertainty-driven frontier selection policy to autonomously explore toward regions of unknown environments.",
-      achievements: [
-
+      description: "Researching autonomous 3D Gaussian Splatting w/ RGB-D for real-time scene reconstruction on low-cost robotic platforms. Developing uncertainty-driven frontier selection policy to autonomously navigate toward regions of unknown environments. Experimenting with language-queryable maps and VLMs for semantic understanding in 3DGS maps and active exploration. Advised by Dr. Truong Nguyen and Dr. Jack Silberman.",
+      achievements: ["Performed extrinsic calibration between LiDAR and camera using GTSAM, resulting in ~95% accuracy w/ URDF estimation.",
+      "Integrated 3D SLAM mapping using a GPU-accelerated LiDAR-Inertial Odometry (LIO) pipeline, ~80% mapping accuracy.",
+      "Fused wheel and IMU odometry into Extended Kalman Filter for precise state estimation and localization, ~90% accuracy.",
+      "Optimized CV models on Jetson Orin Nano using TensorRT & ONNX formats, ~20% edge AI performance improvement.",
+      "Configured Docker development containers for isolated testing environments & reproducibility in lab robot platforms."
       ],
-      technologies: ["3D Gaussian Splatting", "RGB-D", "SLAM", "Extended Kalman Filtering", "ROS2", "Cyclone DDS"],
+      technologies: ["Autonomous Mapping", "Gaussian Splatting", "Scene Reconstruction", "LIO SLAM", "Sensor Calibration", "Edge AI Optimization", "Extended Kalman Filtering"],
     },
     {
-      title: "RoboCup AI Team Lead",
+      title: "Undergrad Research Lead",
+      company: "UCSD Physical AI Lab x Triton Autonomous Systems",
+      location: "La Jolla, CA",
+      period: "August 2026 - Present",
+      duration: "4 months",
+      type: "Membership",
+      logoUrl: "./logos/jsoe.jpeg?height=60&width=60",
+      status: "Current",
+      category: "school",
+      description: "Directed development on a full-scale outdoor robot platform using 3D LiDAR, 360° camera, stereo depth cameras, & GPS/GNSS. Advised by Dr. Jack Silberman.",
+      achievements: [
+      "Implemented GPS/GNSS waypoint navigation w/ PID feedback control & IMU fusion, enabling autonomous route-following.",
+      "Fused YOLO segmentation models into a Visual-Inertial Odometry (VIO) pipeline for semantic mapping, ~75% accuracy.", "Developing LiDAR clustering models for depth estimation and object detection.", 
+      "Integrated ROS2 middleware for robot,operations and telemetry, and quality assurance tested hardware-software integrations."
+      ],
+      technologies: ["Autonomy", "Perception", "Navigation", "GPS/GNSS Navigation", "Object Detection/Avoidance"]
+    },
+    {
+      title: "RoboCup AI Engineer & Team Lead",
       company: "IEEE Student Branch at UCSD",
       location: "La Jolla, CA",
-      period: "June 2026 - Present",
-      duration: "1 month",
+      period: "October 2025 - Present",
+      duration: "13 months",
       type: "Membership",
       logoUrl: "./logos/ieee.png?height=60&width=60",
       status: "Current",
-      category: "school",
-      description: "",
-      achievements: [
-        
-      ],
-      technologies: [],
-    },
-    {
-      title: "RoboCup AI Engineer",
-      company: "IEEE Student Branch at UCSD",
-      location: "La Jolla, CA",
-      period: "October 2025 - June 2026",
-      duration: "9 months",
-      type: "Membership",
-      logoUrl: "./logos/ieee.png?height=60&width=60",
-      status: "Completed",
       category: "school",
       description:
         "Developed AI models and software systems for the IEEE RoboCup (TritonBots) team in our participation at the RoboCup SSL International Competition. Built game controller logic and networking for Sim2Real deployment and SSL gameplay rules.",
       achievements: [
         "Designed modular RL simulator infrastructure, accelerating productivity by ~80%, supporting 6+ concurrent experiments.",
         "Trained intelligent soccer-playing robots using Hierarchical State Machine AI, Joint Action Learning, and Curriculum Learning techniques with Gym for simulation environments, leading to ~90% success with passing and scoring goals.",
-
+        "Experimented with different neural network architectures using attention mechanisms, LSTM layers, and autoencoders.",
+        "Integrated domain randomization and Kalman Filtering for accurate Sim2Real transfer from vision system to robots.",
+        "Developed state machine AI w/ dynamic model predictive control, leading to ~75% success w/ multi-agent cooperation."
       ],
       technologies: ["PyTorch", "Stable Baselines", "Simulations"]
+    },
+    {
+      title: "Undergrad Teaching Assistant: ECE/MAE 148, DSC 180, DSC 190, ECE 191",
+      company: "UCSD Jacobs School of Engineering",
+      location: "La Jolla, CA",
+      period: "July 2026 - Present",
+      duration: "6 months",
+      type: "Part-Time",
+      logoUrl: "./logos/jsoe.jpeg?height=60&width=60",
+      status: "Current",
+      category: "school",
+      description: "Assisting with hands-on robotics courses in deep learning, computer vision, hardware-software integrations, control systems and robot hardware. Gave technical advice to students on their capstones and final projects.",
+      achievements: [
+        "Developed and optimized class robot software frameworks on a Jetson Orin Nano.",
+        "Revamped class materials and documentation, including developing stable software containers.",
+        "Contributed to open-source educational robotics frameworks with sofware improvements and migrations.",
+        "Worked with MAE faculty to facilitate and manage the lab rooms, equipment, and course materials (sensor hardware, electronics components, soldering equipment, etc.)"
+      ],
+      technologies: ["Docker", "ROS2", "Electronics Design/Testing", "3D Printing", "CAD Mechanical Design", "Laser Cutting"],
     },
     {
       title: "Robotics Software Engineer",
@@ -89,7 +115,7 @@ export default function ExperiencePage() {
         "Integrated API endpoints from Postman docs for automated data retrievals using GPT and multi-agentic planning and reasoning.",
         "Shipped backend modules for natural language queries in dataset retreivals via parameter-based extraction."
       ],
-      technologies: ["AWS", "Docker", "OpenAI API","SQL", "Prompt Engineering"]
+      technologies: ["AWS", "Docker", "OpenAI API","SQL", "Context Engineering"]
     },
     {
       title: "Machine Learning Research Intern",
@@ -145,14 +171,14 @@ export default function ExperiencePage() {
         {
           id: "professional-experience",
           title: "Professional Experience",
-          description: "Work experience building and deploying AI/ML systems and data-driven solutions.",
+          description: "Work experience building and deploying robotic systems and AI/ML solutions.",
           icon: BriefcaseBusiness,
           category: "work",
         },
         {
           id: "school-extracurriculars",
-          title: "School Extracurricular Experience",
-          description: "Research and student organization experiences at UC San Diego.",
+          title: "Educational Experience",
+          description: "Research, leadership, and student organization experiences at UC San Diego.",
           icon: GraduationCap,
           category: "school",
         },
@@ -174,7 +200,11 @@ export default function ExperiencePage() {
               <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary via-primary/50 to-transparent hidden md:block"></div>
 
               <div className="space-y-8">
-                {sectionExperiences.map((exp, index) => (
+                {sectionExperiences.map((exp, index) => {
+                  const description = exp.description?.trim()
+                  const achievements = (exp.achievements ?? []).filter((achievement) => achievement.trim())
+
+                  return (
                   <div key={index} className="relative">
                     <div className="absolute left-6 top-8 w-4 h-4 bg-primary rounded-full border-4 border-background shadow-lg hidden md:block z-10"></div>
 
@@ -220,22 +250,26 @@ export default function ExperiencePage() {
                         </CardHeader>
 
                         <CardContent className="pt-6">
-                          <p className="text-muted-foreground mb-6 leading-relaxed">{exp.description}</p>
+                          {description && (
+                            <p className="text-muted-foreground mb-6 leading-relaxed">{description}</p>
+                          )}
 
-                          <div className="mb-6">
-                            <div className="flex items-center gap-2 mb-3">
-                              <Award className="h-5 w-5 text-primary" />
-                              <h4 className="font-semibold">Key Achievements</h4>
+                          {achievements.length > 0 && (
+                            <div className="mb-6">
+                              <div className="flex items-center gap-2 mb-3">
+                                <Award className="h-5 w-5 text-primary" />
+                                <h4 className="font-semibold">Key Achievements</h4>
+                              </div>
+                              <ul className="space-y-2">
+                                {achievements.map((achievement, achievementIndex) => (
+                                  <li key={achievementIndex} className="flex items-start gap-2">
+                                    <div className="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                    <span className="text-sm text-muted-foreground">{achievement}</span>
+                                  </li>
+                                ))}
+                              </ul>
                             </div>
-                            <ul className="space-y-2">
-                              {exp.achievements.map((achievement, achievementIndex) => (
-                                <li key={achievementIndex} className="flex items-start gap-2">
-                                  <div className="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                  <span className="text-sm text-muted-foreground">{achievement}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
+                          )}
 
                           <div>
                             <h4 className="font-semibold mb-3">Technologies & Tools</h4>
@@ -251,7 +285,8 @@ export default function ExperiencePage() {
                       </Card>
                     </div>
                   </div>
-                ))}
+                  )
+                })}
               </div>
             </div>
           </section>
