@@ -12,14 +12,14 @@ export default function ProjectsShowcase() {
   const projects = [
     {
       id: 1,
-      title: "Coordinated Bipedal Robotics",
-      subtitle: "BDX OpenDuck and Isaac Lab",
-      banner: "./placeholder.svg?height=120&width=400",
+      title: "Coordinated Quadruped Locomotion Policy",
+      subtitle: "PiDog Sim2Real w/ Isaac Lab",
+      banner: "./IsaacLab_Screenshot.png?height=120&width=400",
       description:
-        "Researching reinforcement learning methods through simulations by coordinating bipedal robots in complex environments, enhancing their adaptability.",
+        "Researching reinforcement learning methods through simulations by coordinating quadruped robots in complex environments, enhancing their adaptability and testing in Sim2Real.",
       detailedDescription:
         "Training and deploying the BDX OpenDuck URDF for parallel reinforcement learning-based policies. Creating simulative environments and rendering using NVIDIA Isaac Sim with Isaac Lab's RSL-RL framework. Exploring Sim2Real, OpenUSD, and Newton physics engine integrations.",
-      period: "2025 - Present",
+      period: "2026 - Present",
       status: "Current",
       category: "robotics",
       color: "from-purple-500 to-pink-500",
