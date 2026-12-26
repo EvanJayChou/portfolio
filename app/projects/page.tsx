@@ -39,7 +39,7 @@ export default function ProjectsShowcase() {
       id: 2,
       title: "Uncertainty-Guided Autonomous Gaussian Splatting",
       subtitle: "On Low-Cost Robotic Platforms",
-      banner: "./placeholder.svg?height=120&width=400",
+      banner: "./glim_map_indoor.jpg?height=120&width=400",
       description: "",
       detailedDescription: "",
       period: "2026 - Present",
@@ -86,36 +86,6 @@ export default function ProjectsShowcase() {
       ],
       links: {github: "https://github.com/UCSD-Silberman-Classes-and-Projects/148sp26-spring-2026-final-project-team-4"},
     },
-    {
-      id: 4,
-      title: "BioVision Arm - Edge-Controlled Bionic Tracking",
-      subtitle: "UCSD ECE 180 Final Project",
-      banner: "/placeholder.svg?height=120&width=400",
-      description:
-        "Building a mechanical arm controlled by EMG sensors and computer vision.",
-      detailedDescription:
-        "TBD",
-      period: "2026",
-      status: "Complete",
-      category: "robotics",
-      color: "from-green-500 to-blue-500",
-      icon: Brain,
-      technologies: ["EMG Sensing", "Edge Inference", "Machine Learning", "Embedded Firmware"],
-      metrics: { teammates: "3"},
-      achievements: [
-        "3D printed and assembled robotic arm",
-        "Electrically wired camera, PWM, servos, EMG sensors into 1 AUQ board",
-        "Computer Vision Model for 2 degrees of freedom of arm tracking",
-        "EMG AI/ML Deep Learning Model for 3rd degree of freedom (pinch and release)",
-        "Ran both models on the AUQ, using the XNNPACK CPU acceleration framework"
-      ],
-      challenges: [
-        "Lowering latency of CV arm tracker, accomplished by removing the real-time video capture cache",
-        "Onboarding one of the models onto the AUQ's GPU and accelerator framework, which was not compatible with scikit-learn and OpenCV/mediapipe libraries",
-        "Figuring out how to record accurate EMG readings for different muscle strengths depending on electrode placement",
-      ],
-      links: {github: "https://github.com/UCSD-Silberman-Classes-and-Projects/UCSD-ECE180-SUMMER_I-Final_Project-Team_5"},
-    }
   ]
 
   // Publications and Honors Data
